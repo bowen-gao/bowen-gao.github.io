@@ -24,15 +24,19 @@ I hold a Bachelor's degree in Computer Science from the [University of Toronto](
 
 ## Research Highlights
 
+<div class="research-highlights" markdown="1">
+
 <span class="research-highlight">[Drug-The-Whole-Genome Project](https://drug-the-whole-genome.yanyanlan.com/){:target="_blank" rel="noopener noreferrer"} @ [ATOM Lab](https://atomlab.yanyanlan.com/){:target="_blank" rel="noopener noreferrer"}</span>
 
 <span class="research-highlight">[Molecule Virtual Screening Platform](https://drugclip.com/){:target="_blank" rel="noopener noreferrer"}</span>
+
+</div>
 
 ---
 
 ## Publications <span class="section-note">(\* equal contribution)</span>
 
-<h3 class="publication-year">2026</h3>
+<h3 class="publication-year"><span>2026</span></h3>
 
 **Drugging the Undruggable: Benchmarking and Modeling Fragment-Based Screening**  
 Haichuan Tan\*, **Bowen Gao\***, Jiaxin Li, Yinjun Jia, Wenyu Zhu, Wenxuan Xie, Yihong Liu, Yanwen Huang, Jianhui Wang, Yuanhuan Mo, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan  
@@ -51,10 +55,10 @@ Jianhui Wang\*, Wenyu Zhu\*, **Bowen Gao\***, Xin Hong, Ya-Qin Zhang, Wei-Ying M
 
 **Deep Contrastive Learning Enables Genome-wide Virtual Screening**  
 Yinjun Jia\*, **Bowen Gao\***, Jiaxin Tan\*, Jiqing Zheng\*, Xin Hong\*, Wenyu Zhu, Haichuan Tan, Yuan Xiao, Yanwen Huang, Yue Jin, Yafei Yuan, et al.  
-<span class="publication-venue">Science 391.6781 (2026): eads9530</span> / [Paper](https://www.biorxiv.org/content/10.1101/2024.09.02.610777v1.full.pdf){:target="_blank" rel="noopener noreferrer"}
+<span class="publication-venue venue-science">Science 391.6781 (2026): eads9530</span> / [Paper](https://www.biorxiv.org/content/10.1101/2024.09.02.610777v1.full.pdf){:target="_blank" rel="noopener noreferrer"}
 {: .publication-entry}
 
-<h3 class="publication-year">2025</h3>
+<h3 class="publication-year"><span>2025</span></h3>
 
 **CIDD: Collaborative Intelligence for Structure-Based Drug Design Empowered by LLMs**  
 **Bowen Gao\***, Yanwen Huang\*, Yiqiao Liu, Wenxuan Xie, Bowei He, Haichuan Tan, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan  
@@ -76,7 +80,7 @@ Yanwen Huang\*, **Bowen Gao\***, Yinjun Jia, Hongbo Ma, Wei-Ying Ma, Ya-Qin Zhan
 <span class="publication-venue">ICLR 2025</span> / [Paper](https://openreview.net/pdf?id=RyWypcIMiE){:target="_blank" rel="noopener noreferrer"}
 {: .publication-entry}
 
-<h3 class="publication-year">2024</h3>
+<h3 class="publication-year"><span>2024</span></h3>
 
 **Rethinking Specificity in SBDD: Leveraging Delta Score and Energy-Guided Diffusion**  
 **Bowen Gao\***, Minsi Ren\*, Yuyan Ni, Yanwen Huang, Bo Qiang, Zhi-Ming Ma, Wei-Ying Ma, Yanyan Lan  
@@ -88,7 +92,7 @@ Yanwen Huang\*, **Bowen Gao\***, Yinjun Jia, Hongbo Ma, Wei-Ying Ma, Ya-Qin Zhan
 <span class="publication-venue">ICLR 2024</span> / [Paper](https://openreview.net/pdf?id=uMAujpVi9m){:target="_blank" rel="noopener noreferrer"} / [Code](https://github.com/bowen-gao/ProFSA){:target="_blank" rel="noopener noreferrer"}
 {: .publication-entry}
 
-<h3 class="publication-year">2023</h3>
+<h3 class="publication-year"><span>2023</span></h3>
 
 **DrugCLIP: Contrastive Protein-Molecule Representation Learning for Virtual Screening**  
 **Bowen Gao\***, Bo Qiang\*, Haichuan Tan, Yinjun Jia, Minsi Ren, Minsi Lu, Jingjing Liu, Wei-Ying Ma, Yanyan Lan  
@@ -104,17 +108,17 @@ Bo Qiang\*, Yuxuan Song\*, Minkai Xu, Jingjing Gong, **Bowen Gao**, Hao Zhou, We
 
 **PharmAgents: Building a Virtual Pharma with Large Language Model Agents**  
 **Bowen Gao\***, Yanwen Huang\*, Yiqiao Liu\*, Wenxuan Xie\*, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan  
-<span class="publication-venue">arXiv 2025</span> / [Paper](https://arxiv.org/abs/2503.22164){:target="_blank" rel="noopener noreferrer"}
+<span class="publication-venue venue-preprint">arXiv 2025</span> / [Paper](https://arxiv.org/abs/2503.22164){:target="_blank" rel="noopener noreferrer"}
 {: .publication-entry}
 
 **Coder as Editor: Code-driven Interpretable Molecular Optimization**  
 Wenyu Zhu, Chengzhu Li, Xiaohe Tian, Yifan Wang, Yinjun Jia, Jianhui Wang, **Bowen Gao**, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan  
-<span class="publication-venue">arXiv 2025</span> / [Paper](https://arxiv.org/abs/2510.14455){:target="_blank" rel="noopener noreferrer"}
+<span class="publication-venue venue-preprint">arXiv 2025</span> / [Paper](https://arxiv.org/abs/2510.14455){:target="_blank" rel="noopener noreferrer"}
 {: .publication-entry}
 
 **Multi-level Interaction Modeling for Protein Mutational Effect Prediction**  
 Yuanle Mo, Xin Hong, **Bowen Gao**, Yinjun Jia, Yanyan Lan  
-<span class="publication-venue">arXiv 2024</span> / [Paper](https://arxiv.org/abs/2405.17802){:target="_blank" rel="noopener noreferrer"}
+<span class="publication-venue venue-preprint">arXiv 2024</span> / [Paper](https://arxiv.org/abs/2405.17802){:target="_blank" rel="noopener noreferrer"}
 {: .publication-entry}
 
 ---

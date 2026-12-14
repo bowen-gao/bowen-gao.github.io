@@ -1,11 +1,12 @@
-/* A restrained finish for the original academic homepage.
+/* Editorial typography and restrained color for the original academic homepage.
    Scoped to this page so existing CV and other pages retain their layout. */
 .homepage-refined {
-  --academic-ink: #28323c;
-  --academic-muted: #5f6b75;
-  --academic-link: #2e617d;
-  --academic-line: #e3e7eb;
-  background: #fff;
+  --academic-ink: #292735;
+  --academic-muted: #676574;
+  --academic-link: #66518c;
+  --academic-line: #e7e3ed;
+  --academic-tint: #f6f3fa;
+  background: #fefeff;
   color: var(--academic-ink);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   font-size: 16px;
@@ -25,6 +26,8 @@
 }
 
 .homepage-refined .masthead {
+  border-top: 3px solid var(--academic-link);
+  background: #fff;
   border-bottom: 1px solid var(--academic-line);
   animation: none;
 }
@@ -122,8 +125,10 @@
   max-width: 100%;
   padding: 4px;
   object-fit: cover;
-  border: 1px solid var(--academic-line);
+  border: 1px solid #dcd3e9;
   border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(61, 43, 92, .07);
 }
 
 .homepage-refined .author__content {
@@ -139,6 +144,7 @@
   font-size: 24px;
   font-weight: 600;
   letter-spacing: -.5px;
+  color: #443256;
 }
 
 .homepage-refined .sidebar .author__bio {
@@ -198,15 +204,17 @@
 .homepage-refined .author__urls .fa,
 .homepage-refined .author__urls .fas,
 .homepage-refined .author__urls .fab {
-  color: #6a7a86;
+  color: #827192;
   margin-right: 3px;
 }
 
 .homepage-refined .page__title {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #3e3053;
   margin: 0 0 22px;
-  font-size: 30px;
+  font-size: 35px;
   line-height: 1.25;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -.6px;
 }
 
@@ -232,11 +240,14 @@
 }
 
 .homepage-refined .page__content h2 {
+  position: relative;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #40334f;
   margin: 40px 0 22px;
-  padding-bottom: 11px;
+  padding-bottom: 13px;
   border-bottom: 1px solid var(--academic-line);
-  font-size: 24px;
-  font-weight: 600;
+  font-size: 27px;
+  font-weight: 400;
   line-height: 1.4;
   letter-spacing: -.35px;
 }
@@ -255,9 +266,9 @@
   align-items: center;
   gap: 16px;
   margin: 28px 0 20px;
-  color: var(--academic-muted);
-  font-size: 17px;
-  font-weight: 500;
+  color: var(--academic-link);
+  font-size: 15px;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   line-height: 1.5;
 }
@@ -266,7 +277,7 @@
   content: "";
   flex: 1;
   height: 1px;
-  background: #edf0f2;
+  background: var(--academic-line);
 }
 
 .homepage-refined .page__content .publication-entry {
@@ -289,12 +300,20 @@
 }
 
 .homepage-refined .publication-venue {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 1px 8px;
+  background: var(--academic-tint);
+  border: 1px solid #e9e1f1;
+  border-radius: 4px;
   color: var(--academic-link);
   font-size: 13px;
   font-weight: 600;
 }
 
 .homepage-refined .publication-entry a {
+  padding-bottom: 1px;
+  border-bottom: 1px solid #d7cee3;
   font-size: 13px;
 }
 
@@ -330,7 +349,7 @@
 
 .homepage-refined .page__footer {
   color: var(--academic-muted);
-  background: #f8f9fa;
+  background: #f7f5f9;
   border-top: 1px solid var(--academic-line);
 }
 
@@ -338,6 +357,60 @@
   max-width: 1140px;
   padding-inline: 30px;
   font-size: 13px;
+}
+
+
+.homepage-refined .page__content h2::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 34px;
+  height: 2px;
+  background: #9a86b4;
+}
+
+.homepage-refined .page__content .section-note {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+.homepage-refined .publication-year > span {
+  padding: 3px 12px;
+  border-radius: 5px;
+  border: 1px solid #e9e1f1;
+  background: var(--academic-tint);
+}
+
+.homepage-refined .publication-venue.venue-science {
+  color: #8b5e2b;
+  border-color: #eadcc9;
+  background: #fbf5ec;
+}
+
+.homepage-refined .publication-venue.venue-preprint {
+  color: #6b6873;
+  border-color: #e5e3e8;
+  background: #f6f5f7;
+}
+
+.homepage-refined .research-highlights {
+  padding: 2px 20px;
+  border-left: 3px solid #b09ac9;
+  background: #f8f6fb;
+  border-radius: 0 7px 7px 0;
+}
+
+.homepage-refined .research-highlights p {
+  margin: 0;
+  padding: 13px 0;
+}
+
+.homepage-refined .research-highlights p + p {
+  border-top: 1px solid #e9e2f0;
+}
+
+.homepage-refined .research-highlight a:first-child {
+  font-weight: 600;
 }
 
 @media (max-width: 900px) {
@@ -426,13 +499,18 @@
   }
 
   .homepage-refined .page__title {
-    font-size: 27px;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #3e3053;
+    font-size: 31px;
     margin-bottom: 18px;
   }
 
   .homepage-refined .page__content h2 {
+  position: relative;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #40334f;
     margin-top: 34px;
-    font-size: 23px;
+    font-size: 25px;
   }
 
   .homepage-refined .page__content .section-note {
