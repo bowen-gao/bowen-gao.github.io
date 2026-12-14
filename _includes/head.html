@@ -18,7 +18,7 @@
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
 {% if page.homepage_refinement %}
-<link rel="stylesheet" href="{{ base_path }}/assets/css/homepage-refinement.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/homepage-refinement.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 {% endif %}
 
 <meta http-equiv="cleartype" content="on">
