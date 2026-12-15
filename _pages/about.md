@@ -26,7 +26,13 @@ I hold a Bachelor's degree in Computer Science from the [University of Toronto](
 
 <div class="research-highlights" markdown="1">
 
-I am building **AIPher (艾斐智药)**, an AI-driven drug discovery startup incubated by [ATOM Lab](https://atomlab.yanyanlan.com/){:target="_blank" rel="noopener noreferrer"} at Tsinghua AIR. We develop AI models and scientific agents to accelerate drug discovery.
+<div class="aipher-intro" markdown="1">
+
+<img class="aipher-logo" src="{{ '/images/aipher-logo.png' | relative_url }}" alt="AIPher" width="2035" height="522" loading="lazy" decoding="async">
+
+We are building **AIPher (艾斐智药)**, an AI-driven drug discovery startup incubated by [ATOM Lab](https://atomlab.yanyanlan.com/){:target="_blank" rel="noopener noreferrer"} at Tsinghua AIR. We develop AI models and scientific agents to accelerate drug discovery.
+
+</div>
 
 **We're hiring!** We welcome researchers, engineers, and interns interested in AI agents, AI for drug discovery, software engineering, and drug discovery research. To join us, send your CV and a brief introduction to [bowen.gao@aipher-tech.com](mailto:bowen.gao@aipher-tech.com).
 

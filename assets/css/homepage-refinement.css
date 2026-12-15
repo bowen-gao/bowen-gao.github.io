@@ -405,8 +405,37 @@
   padding: 13px 0;
 }
 
-.homepage-refined .research-highlights p + p {
+.homepage-refined .research-highlights > p + p,
+.homepage-refined .research-highlights > .aipher-intro + p {
   border-top: 1px solid #e9e2f0;
+}
+
+.homepage-refined .aipher-intro {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 20px 0;
+}
+
+.homepage-refined .aipher-intro .aipher-logo {
+  display: block;
+  width: 148px;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.homepage-refined .research-highlights .aipher-intro p {
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 640px) {
+  .homepage-refined .aipher-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
 }
 
 .homepage-refined .research-highlight a:first-child {
