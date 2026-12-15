@@ -239,7 +239,29 @@
   text-decoration: underline;
 }
 
+.homepage-refined .section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.homepage-refined .section-links a {
+  padding-block: 4px;
+  border-bottom: 1px solid #d7cee3;
+}
+
+.homepage-refined .page__content a[href^="mailto:"] {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: #b09ac9;
+}
+
 .homepage-refined .page__content h2 {
+  scroll-margin-top: 24px;
   position: relative;
   font-family: Georgia, "Times New Roman", serif;
   color: #40334f;
@@ -431,7 +453,7 @@
   padding: 0;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .homepage-refined .aipher-intro {
     grid-template-columns: minmax(0, 1fr);
     gap: 16px;
@@ -528,16 +550,11 @@
   }
 
   .homepage-refined .page__title {
-  font-family: Georgia, "Times New Roman", serif;
-  color: #3e3053;
     font-size: 31px;
     margin-bottom: 18px;
   }
 
   .homepage-refined .page__content h2 {
-  position: relative;
-  font-family: Georgia, "Times New Roman", serif;
-  color: #40334f;
     margin-top: 34px;
     font-size: 25px;
   }
@@ -561,6 +578,10 @@
 }
 
 @media print {
+  .homepage-refined .section-links {
+    display: none;
+  }
+
   .homepage-refined #main {
     display: block;
     max-width: none;

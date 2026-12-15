@@ -12,13 +12,17 @@ redirect_from:
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 
-I am a Computer Science PhD student at Tsinghua University, supervised by Professor [Ya-Qin Zhang](https://scholar.google.com/citations?user=mDOMfxIAAAAJ&hl=en) and Professor [Yanyan Lan](https://yanyanlan.com/).
+I’m a PhD student in computer science at Tsinghua University, advised by Professors [Ya-Qin Zhang](https://scholar.google.com/citations?user=mDOMfxIAAAAJ&hl=en) and [Yanyan Lan](https://yanyanlan.com/). I study **AI for drug discovery (AIDD)**.
 
-My research focuses on **AI for Drug Discovery (AIDD)**, with a particular emphasis on developing and applying deep learning models for the representation and generation of small molecules and proteins. I aim to build **data-centric** methods to address the data scarcity problem in the AIDD domain.
+How can we train models to represent and generate small molecules and proteins when experimental data are scarce? I explore this question through **data-centric** approaches to deep learning.
 
-Before beginning my PhD in August 2024, I worked as a Research Engineer at [Tsinghua AIR](https://air.tsinghua.edu.cn/en/) from September 2022 to August 2024, where I focused on machine learning techniques for drug discovery research. Prior to that, I worked as a Machine Learning Engineer at [ByteDance](https://www.bytedance.com/en) from July 2021 to September 2022, contributing to core recommendation and advertising models for major platforms including Toutiao, Douyin, and TikTok.
+Before my PhD, I worked on drug discovery at [Tsinghua AIR](https://air.tsinghua.edu.cn/en/) and on recommendation and advertising models at [ByteDance](https://www.bytedance.com/en). I earned my master’s in electrical engineering from [Caltech](https://www.caltech.edu/) and my bachelor’s in computer science from the [University of Toronto](https://www.utoronto.ca/).
 
-I hold a Bachelor's degree in Computer Science from the [University of Toronto](https://www.utoronto.ca/) (2019, GPA: 3.85/4.0, Highest Honors) and a Master's degree in Electrical Engineering from [Caltech](https://www.caltech.edu/) (2021, GPA: 4.2/4.3).
+<nav class="section-links" aria-label="On this page">
+  <a href="#publications--equal-contribution">Publications</a>
+  <a href="#preprints--equal-contribution">Preprints</a>
+  <a href="#contact">Contact</a>
+</nav>
 
 ---
 
@@ -30,11 +34,11 @@ I hold a Bachelor's degree in Computer Science from the [University of Toronto](
 
 <img class="aipher-logo" src="{{ '/images/aipher-logo.png' | relative_url }}" alt="AIPher" width="2035" height="522" loading="lazy" decoding="async">
 
-We are building **AIPher (艾斐智药)**, an AI-driven drug discovery startup incubated by [ATOM Lab](https://atomlab.yanyanlan.com/){:target="_blank" rel="noopener noreferrer"} at Tsinghua AIR. We develop AI models and scientific agents to accelerate drug discovery.
+We are building **AIPher (艾斐智药)**, a drug discovery startup incubated by [ATOM Lab](https://atomlab.yanyanlan.com/){:target="_blank" rel="noopener noreferrer"} at Tsinghua AIR. We develop AI models and scientific agents for drug discovery.
 
 </div>
 
-**We're hiring!** We welcome researchers, engineers, and interns interested in AI agents, AI for drug discovery, software engineering, and drug discovery research. To join us, send your CV and a brief introduction to [bowen.gao@aipher-tech.com](mailto:bowen.gao@aipher-tech.com).
+**We’re hiring** researchers, engineers, and interns in AI agents, software engineering, and drug discovery. Send your CV and a short introduction to [bowen.gao@aipher-tech.com](mailto:bowen.gao@aipher-tech.com).
 
 </div>
 
@@ -170,7 +174,7 @@ Yuanle Mo, Xin Hong, **Bowen Gao**, Yinjun Jia, Yanyan Lan
 
 ## Contact
 
-* **Email:** billgao0111@gmail.com
+* **Email:** [billgao0111@gmail.com](mailto:billgao0111@gmail.com)
 * **Location:** Beijing, China
 * **LinkedIn:** [linkedin.com/in/bgao](https://www.linkedin.com/in/bgao)
 * **Google Scholar:** [Bowen Gao](https://scholar.google.com/citations?user=cTGzVe8AAAAJ&hl=en)
