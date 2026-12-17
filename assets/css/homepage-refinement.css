@@ -96,13 +96,67 @@
   padding: 48px 30px 54px;
 }
 
-.homepage-refined .research-banner__inner::before {
-  content: "";
+.homepage-refined .protein-scene {
   position: absolute;
-  z-index: -1;
   inset: 0 -13% 0 33%;
-  background: url("../../images/protein-ribbon.webp") center 49% / cover;
-  mask-image: linear-gradient(90deg, transparent 6%, black 42%, black 80%, transparent);
+  pointer-events: none;
+}
+
+.homepage-refined .protein-scene img {
+  transition: none;
+  position: absolute;
+  inset: -6%;
+  width: 112%;
+  max-width: none;
+  height: 112%;
+  object-fit: cover;
+  object-position: center 49%;
+}
+
+.homepage-refined .protein-scene canvas,
+.homepage-refined .protein-scene::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.homepage-refined .protein-scene::after {
+  content: "";
+  inset-inline: -7%;
+  width: auto;
+  background: linear-gradient(90deg, #060d24 12%, transparent 43%, transparent 76%, #060d24 94%);
+}
+
+.homepage-refined .research-banner__inner > :is(.affiliation,.research-title,.section-links) {
+  position: relative;
+}
+
+.homepage-refined .protein-toggle:not([hidden]) {
+  position: absolute;
+  z-index: 1;
+  right: 24px;
+  bottom: 16px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  color: white;
+  background: #060d24a8;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.homepage-refined .protein-toggle:hover {
+  color: #87eeeb;
+  background: #060d24;
+}
+
+.homepage-refined .protein-toggle:not(.paused) .play-icon,
+.homepage-refined .protein-toggle.paused .pause-icon {
+  display: none;
 }
 
 .homepage-refined .affiliation {
@@ -669,10 +723,20 @@
     padding: 26px 22px 24px;
   }
 
-  .homepage-refined .research-banner__inner::before {
+  .homepage-refined .protein-scene {
     inset: 0 -18% 0 0;
-    background-position: center 46%;
-    mask-image: linear-gradient(90deg, transparent 10%, #0003 60%, black 88%);
+  }
+
+  .homepage-refined .protein-scene::after {
+    background: linear-gradient(90deg, #060d24 10%, #060d24b8 55%, transparent 80%);
+  }
+
+  .homepage-refined .protein-toggle:not([hidden]) {
+    top: 10px;
+    right: 12px;
+    bottom: auto;
+    width: 32px;
+    height: 32px;
   }
 
   .homepage-refined .research-title {

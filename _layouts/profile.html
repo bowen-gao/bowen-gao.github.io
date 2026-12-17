@@ -3,6 +3,7 @@ layout: default
 ---
 <div class="research-banner profile-banner">
   <div class="research-banner__inner">
+    {% include protein-banner.html %}
     <div class="affiliation">{{ site.author.name }}</div>
     <h1 class="research-title"><span>{{ page.title }}</span></h1>
     {% if page.pdf %}

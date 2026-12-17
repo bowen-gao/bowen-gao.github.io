@@ -1,0 +1,11 @@
+<div class="protein-scene" aria-hidden="true">
+  <img src="{{ '/images/protein-ribbon.webp' | relative_url }}?v=2" width="1536" height="1024" alt="" fetchpriority="high">
+  <canvas></canvas>
+</div>
+<button class="protein-toggle" type="button" aria-label="Pause animation" hidden>
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+    <path class="pause-icon" d="M4 3h3v10H4zM9 3h3v10H9z"/>
+    <path class="play-icon" d="M4 2v12l10-6z"/>
+  </svg>
+</button>
+<script defer src="{{ '/assets/js/protein-banner.js' | relative_url }}"></script>
