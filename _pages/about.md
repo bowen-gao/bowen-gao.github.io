@@ -18,12 +18,6 @@ How can we train models to represent and generate small molecules and proteins w
 
 Before my PhD, I worked on drug discovery at [Tsinghua AIR](https://air.tsinghua.edu.cn/en/) and on recommendation and advertising models at [ByteDance](https://www.bytedance.com/en). I earned my master’s in electrical engineering from [Caltech](https://www.caltech.edu/) and my bachelor’s in computer science from the [University of Toronto](https://www.utoronto.ca/).
 
-<nav class="section-links" aria-label="On this page">
-  <a href="#publications--equal-contribution">Publications</a>
-  <a href="#preprints--equal-contribution">Preprints</a>
-  <a href="#contact">Contact</a>
-</nav>
-
 ---
 
 ## AIPher & Opportunities
