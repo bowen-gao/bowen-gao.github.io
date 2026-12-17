@@ -76,7 +76,39 @@
     }
   }
 
+  const motion = scene.querySelector('.protein-motion');
+  let drag = null;
+  scene.classList.add('draggable');
+  scene.addEventListener('pointerdown', event => {
+    if (drag || !event.isPrimary || event.button !== 0) return;
+    scene.setPointerCapture(event.pointerId);
+    drag = {id: event.pointerId, x: event.clientX, y: event.clientY};
+    scene.classList.add('dragging');
+  });
+
+  scene.addEventListener('pointermove', event => {
+    if (!drag || drag.id !== event.pointerId) return;
+    // Ease into the bounds and zoom just enough to keep the edges covered.
+    const dx = width * .12 * Math.tanh((event.clientX - drag.x) / (width * .12));
+    const dy = height * .12 * Math.tanh((event.clientY - drag.y) / (height * .12));
+    const scale = 1 + 2 * Math.max(Math.abs(dx) / width, Math.abs(dy) / height);
+    motion.style.transform = 'translate3d(' + dx + 'px,' + dy + 'px,0) scale(' + scale + ')';
+  });
+
+  function release(event) {
+    if (!drag || (event.pointerId != null && drag.id !== event.pointerId)) return;
+    drag = null;
+    scene.classList.remove('dragging');
+    motion.style.transform = '';
+    targetX = targetY = 0;
+  }
+
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+    scene.addEventListener(type, release);
+  }
+  window.addEventListener('blur', release);
   banner.addEventListener('pointermove', event => {
+    if (drag) return;
     if (event.pointerType !== 'mouse' || paused || reduced.matches) return;
     const rect = banner.getBoundingClientRect();
     targetX = 2 * (event.clientX - rect.left) / rect.width - 1;

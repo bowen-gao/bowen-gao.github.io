@@ -1,6 +1,8 @@
 <div class="protein-scene" aria-hidden="true">
-  <img src="{{ '/images/protein-ribbon.webp' | relative_url }}?v=2" width="1536" height="1024" alt="" fetchpriority="high">
-  <canvas></canvas>
+  <div class="protein-motion">
+    <img draggable="false" src="{{ '/images/protein-ribbon.webp' | relative_url }}?v=2" width="1536" height="1024" alt="" fetchpriority="high">
+    <canvas></canvas>
+  </div>
 </div>
 <button class="protein-toggle" type="button" aria-label="Pause animation" hidden>
   <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -8,4 +10,4 @@
     <path class="play-icon" d="M4 2v12l10-6z"/>
   </svg>
 </button>
-<script defer src="{{ '/assets/js/protein-banner.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/protein-banner.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>

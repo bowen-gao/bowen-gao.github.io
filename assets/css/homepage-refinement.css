@@ -99,7 +99,40 @@
 .homepage-refined .protein-scene {
   position: absolute;
   inset: 0 -13% 0 33%;
+  overflow: hidden;
+}
+
+.homepage-refined .protein-scene.draggable {
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+}
+
+.homepage-refined .protein-motion {
+  position: absolute;
+  inset: 0;
+  transition: transform .55s cubic-bezier(.2,.75,.25,1);
+}
+
+.homepage-refined .protein-scene.dragging {
+  cursor: grabbing;
+}
+
+.homepage-refined .dragging .protein-motion {
+  transition: none;
+}
+
+/* Leave the artwork beside the banner text available for dragging. */
+.homepage-refined .research-banner__inner > :is(.affiliation,.research-title) {
+  width: fit-content;
+}
+
+.homepage-refined .research-banner .section-links {
   pointer-events: none;
+}
+
+.homepage-refined .research-banner .section-links a {
+  pointer-events: auto;
 }
 
 .homepage-refined .protein-scene img {
