@@ -1190,3 +1190,169 @@
     text-align: center;
   }
 }
+
+.homepage-refined .protein-open:not([hidden]) {
+  position: absolute;
+  z-index: 1;
+  right: 68px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding-inline: 12px;
+  background: #07152bea;
+  color: #8af0e2;
+  border: 1px solid #8af0e2;
+  border-radius: 24px;
+  cursor: pointer;
+  font: 600 14px/1 system-ui, sans-serif;
+}
+
+.homepage-refined .protein-open:hover {
+  background: #183c52;
+}
+
+html:has(.molecule-dialog[open]) {
+  overflow: hidden;
+}
+
+.homepage-refined .molecule-dialog {
+  width: min(880px, 94vw);
+  height: min(760px, 92vh);
+  height: min(760px, 92dvh);
+  margin: auto;
+  padding: 0;
+  color: #fff;
+  background: radial-gradient(ellipse at center, #153663, #080f27 70%);
+  border: 1px solid #7287b466;
+  border-radius: 20px;
+}
+
+.homepage-refined .molecule-dialog[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0,1fr) auto;
+}
+
+.homepage-refined .molecule-dialog::backdrop {
+  background: #030919c9;
+  backdrop-filter: blur(7px);
+}
+
+.homepage-refined .molecule-dialog :is(header,footer) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 24px;
+}
+
+.homepage-refined .molecule-dialog header a {
+  color: #88efea;
+  font: 600 12px/1.5 ui-monospace, monospace;
+  letter-spacing: .09em;
+  text-decoration: none;
+}
+
+.homepage-refined .molecule-dialog h2 {
+  margin: 4px 0 0;
+  color: white;
+  font-size: 25px;
+  border: none;
+}
+
+.homepage-refined .molecule-stage {
+  position: relative;
+  touch-action: none;
+  cursor: grab;
+}
+
+.homepage-refined .molecule-stage:active {
+  cursor: grabbing;
+}
+
+.homepage-refined .molecule-stage:focus-visible {
+  outline: 1px solid #82f6ed;
+  outline-offset: -4px;
+}
+
+.homepage-refined .molecule-status:not(:empty) {
+  position: absolute;
+  top: 45%;
+  width: 100%;
+  text-align: center;
+  padding: 16px;
+}
+
+.homepage-refined .molecule-dialog footer {
+  border-top: 1px solid #ffffff20;
+}
+
+.homepage-refined .molecule-dialog footer p {
+  color: #cbd9f9;
+  font-size: 14px;
+  margin: 0;
+}
+
+.homepage-refined .molecule-dialog button {
+  background: #ffffff0c;
+  border: 1px solid #ffffff42;
+  border-radius: 10px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.homepage-refined .molecule-dialog button:is(:hover,[aria-pressed=true]) {
+  color: #081633;
+  background: #8af0e2;
+}
+
+@media (max-width: 640px) {
+  .homepage-refined .protein-open:not([hidden]) {
+    top: 10px;
+    bottom: auto;
+    right: 50px;
+    height: 32px;
+    padding-inline: 8px;
+  }
+
+  .homepage-refined .molecule-dialog :is(header,footer) {
+    padding: 12px 14px;
+  }
+
+  .homepage-refined .molecule-dialog footer {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .homepage-refined .molecule-dialog {
+    height: min(92dvh, 88vw + 206px);
+  }
+}
+
+@media (max-width: 360px) {
+  .homepage-refined .protein-open svg {
+    display: none;
+  }
+
+  .homepage-refined .affiliation::before {
+    width: 18px;
+  }
+}
+
+@media (max-height: 470px) {
+  .homepage-refined .molecule-dialog :is(header,footer) {
+    padding-block: 6px;
+  }
+
+  .homepage-refined .molecule-dialog footer p,
+  .homepage-refined .molecule-dialog header a {
+    display: none;
+  }
+}

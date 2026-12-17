@@ -70,7 +70,7 @@
     if (reduced.matches) {
       ctx.clearRect(0, 0, width, height);
       image.style.transform = '';
-    } else if (visible && !paused && !document.hidden) {
+    } else if (visible && !paused && !document.hidden && !banner.querySelector('dialog[open]')) {
       last = performance.now();
       frame = requestAnimationFrame(draw);
     }
@@ -128,5 +128,7 @@
     update();
   }).observe(banner);
   document.addEventListener('visibilitychange', update);
+  banner.querySelector('dialog')?.addEventListener('close', update);
+  banner.addEventListener('vieweropen', update);
   reduced.addEventListener('change', update);
 })();
