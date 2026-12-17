@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 156">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15163f"/><stop offset="1" stop-color="#353384"/></linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".8" fill="#7c85e8"/></pattern>
+    <g id="helix" stroke-linecap="round">
+      <path d="M10-14V14M20-26V26M30-34V34M40-37V37M50-34V34M60-26V26M70-14V14" stroke="#93a1ff" stroke-width="2"/>
+      <path d="M0 0Q40-74 80 0" fill="none" stroke="#92fff0" stroke-width="6"/>
+      <path d="M0 0Q40 74 80 0" fill="none" stroke="#b49bff" stroke-width="6"/>
+    </g>
+  </defs>
+  <rect width="320" height="156" fill="url(#bg)"/>
+  <rect width="320" height="156" fill="url(#dots)" opacity=".45"/>
+  <g transform="rotate(-14 160 78) translate(0 78)">
+    <use href="#helix"/><use href="#helix" transform="translate(80) scale(1 -1)"/>
+    <use href="#helix" x="160"/><use href="#helix" transform="translate(240) scale(1 -1)"/>
+  </g>
+  <rect x="145" width="30" height="156" fill="#72e5ff" opacity=".13"/>
+  <path d="M160 0V156" stroke="#7eefff"/>
+  <circle cx="160" cy="78" r="8" fill="white"/>
+</svg>

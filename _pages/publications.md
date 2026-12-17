@@ -1,20 +1,11 @@
 ---
-layout: archive
-title: "Publications"
+layout: profile
+title: "Research Papers"
 permalink: /publications/
 author_profile: true
+profile_theme: true
 ---
 
-{% if page.author and site.data.authors[page.author] %}
-  {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
-{% endif %}
+[Google Scholar]({{ site.author.googlescholar }}) · [Workshops](#workshops) · [Preprints](#preprints--equal-contribution)
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a style="text-decoration:none;" href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include papers.html %}

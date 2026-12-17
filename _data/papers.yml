@@ -1,0 +1,150 @@
+- id: coder
+  group: '2026'
+  title: 'Coder as Editor: Code-driven Interpretable Molecular Editing'
+  authors: Wenyu Zhu, Chengzhu Li, Xiaohe Tian, Yifan Wang, Yinjun Jia, Jianhui Wang, Bowen Gao, Haichuan Tan, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan
+  venue: Findings of EMNLP 2026
+  url: https://aclanthology.org/2026.findings-emnlp.248/
+- id: fragclip
+  group: '2026'
+  title: 'Drugging the Undruggable: Benchmarking and Modeling Fragment-Based Screening'
+  authors: Haichuan Tan*, Bowen Gao*, Jiaxin Li, Yinjun Jia, Wenyu Zhu, Wenxuan Xie, Yihong Liu, Yanwen Huang, Jianhui Wang, Yuanhuan Mo, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan
+  venue: ICLR 2026
+  url: https://openreview.net/forum?id=MMLAvR1juf
+- id: s2drug
+  group: '2026'
+  title: 'S²Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening'
+  authors: Bowei He, Bowen Gao, Yankai Chen, Yanyan Lan, Chen Ma, Philip S. Yu, Ya-Qin Zhang, Wei-Ying Ma
+  venue: AAAI 2026
+  url: https://doi.org/10.1609/aaai.v40i1.36997
+- id: hypseek
+  group: '2026'
+  title: Learning Protein–Ligand Binding in Hyperbolic Space
+  authors: Jianhui Wang*, Wenyu Zhu*, Bowen Gao*, Xin Hong, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan
+  venue: AAAI 2026
+  url: https://doi.org/10.1609/aaai.v40i2.37086
+- id: science
+  group: '2026'
+  title: Deep Contrastive Learning Enables Genome-wide Virtual Screening
+  authors: Yinjun Jia*, Bowen Gao*, Jiaxin Tan*, Jiqing Zheng*, Xin Hong*, Wenyu Zhu, Haichuan Tan, Yuan Xiao, Liping Tan, Hongyi Cai, et al.
+  venue: Science 391 (6781), eads9530 (2026)
+  url: https://doi.org/10.1126/science.ads9530
+- id: cidd
+  group: '2025'
+  title: 'CIDD: Collaborative Intelligence for Structure-Based Drug Design Empowered by LLMs'
+  authors: Bowen Gao*, Yanwen Huang*, Yiqiao Liu, Wenxuan Xie, Bowei He, Haichuan Tan, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan
+  venue: NeurIPS 2025
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/14391f8ff68b7c51314f7897c581af9c-Abstract-Conference.html
+- id: aanet
+  group: '2025'
+  title: 'AANet: Virtual Screening under Structural Uncertainty via Alignment and Aggregation'
+  authors: Wenyu Zhu*, Jianhui Wang*, Bowen Gao*, Yinjun Jia, Haichuan Tan, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan
+  venue: NeurIPS 2025
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/bf6849169bb0466f953aca6b4aaebd65-Abstract-Conference.html
+  code: https://github.com/Wiley-Z/AANet
+- id: figrdock
+  group: '2025'
+  title: 'FIGRDock: Fast Interaction-Guided Regression for Flexible Docking'
+  authors: Shikun Feng*, Bicheng Lin*, Yuanhuan Mo*, Yuyan Ni, Wenyu Zhu, Bowen Gao, Wei-Ying Ma, Haitao Li, Yanyan Lan
+  venue: NeurIPS 2025
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7c04aea54c2a60a632a47bd451cd2849-Abstract-Conference.html
+- id: siu
+  group: '2025'
+  title: 'Redefining the Task of Bioactivity Prediction'
+  authors: Yanwen Huang*, Bowen Gao*, Yinjun Jia, Hongbo Ma, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan
+  venue: ICLR 2025
+  url: https://openreview.net/pdf?id=S8gbnkCgxZ
+- id: sbdd_bench
+  group: '2025'
+  title: Reframing Structure-Based Drug Design Model Evaluation via Metrics Correlated to Practical Needs
+  authors: Bowen Gao*, Haichuan Tan*, Yanwen Huang, Minsi Ren, Xiao Huang, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan
+  venue: ICLR 2025
+  url: https://openreview.net/pdf?id=RyWypcIMiE
+- id: delta_full
+  group: '2024'
+  title: 'Rethinking Specificity in SBDD: Leveraging Delta Score and Energy-Guided Diffusion'
+  authors: Bowen Gao*, Minsi Ren*, Yuyan Ni, Yanwen Huang, Bo Qiang, Zhi-Ming Ma, Wei-Ying Ma, Yanyan Lan
+  venue: ICML 2024
+  url: https://proceedings.mlr.press/v235/gao24k.html
+  code: https://github.com/bowen-gao/sbdd_practical_evaluation
+- id: profsa
+  group: '2024'
+  title: Self-supervised Pocket Pretraining via Protein Fragment-Surroundings Alignment
+  authors: Bowen Gao*, Yinjun Jia*, Yuanle Mo, Yuyan Ni, Weiying Ma, Zhiming Ma, Yanyan Lan
+  venue: ICLR 2024
+  url: https://openreview.net/pdf?id=uMAujpVi9m
+  code: https://github.com/bowen-gao/ProFSA
+- id: drugclip
+  group: '2023'
+  title: 'DrugCLIP: Contrastive Protein-Molecule Representation Learning for Virtual Screening'
+  authors: Bowen Gao*, Bo Qiang*, Haichuan Tan, Yinjun Jia, Minsi Ren, Minsi Lu, Jingjing Liu, Wei-Ying Ma, Yanyan Lan
+  venue: NeurIPS 2023
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/file/8bd31288ad8e9a31d519fdeede7ee47d-Paper-Conference.pdf
+  code: https://github.com/bowen-gao/DrugCLIP
+- id: hierdiff
+  group: '2023'
+  title: 'Coarse-to-Fine: a Hierarchical Diffusion Model for Molecule Generation in 3D'
+  authors: Bo Qiang*, Yuxuan Song*, Minkai Xu, Jingjing Gong, Bowen Gao, Hao Zhou, Weiying Ma, Yanyan Lan
+  venue: ICML 2023
+  url: https://proceedings.mlr.press/v202/qiang23a.html
+  code: https://github.com/qiangbo1222/HierDiff
+- id: molopt
+  group: Workshops
+  title: 'MolOpt-Eval: Can Frontier LLMs Perform Structure-Based Hit-to-Lead Optimization?'
+  authors: Chengzhu Li*, Haichuan Tan*, Wenyu Zhu, Bowen Gao, Jiqing Zheng, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan
+  venue: ICML GenBio Workshop 2026
+  url: https://openreview.net/pdf/872dad4f2d069daa6be8ea1b33994b7a1fee6805.pdf
+- id: af3
+  group: Workshops
+  title: How Good is AlphaFold3 at Ranking Drug Binding Affinities?
+  authors: Xin Hong*, Bowen Gao*, Yinjun Jia*, Wenyu Zhu, Qixuan Chen, Xiaohe Tian, Zhenyi Zhong, Jianhui Wang, Yanyan Lan
+  venue: ICML GenBio Workshop 2025
+  url: https://openreview.net/forum?id=10Jkkqyzlw
+- id: multigranular
+  group: Workshops
+  title: Multi-Granular Contrastive Alignment and Fusion for Fragment-Enhanced Virtual Screening
+  authors: Haichuan Tan*, Bowen Gao*, Jiaxin Li, Yanwen Huang, Wenyu Zhu, Jianhui Wang, Yinjun Jia, Yuanhuan Mo, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan
+  venue: ICML GenBio Workshop 2025
+  url: https://openreview.net/forum?id=Pt18WpGHHn
+- id: delta
+  group: Workshops
+  title: 'Delta Score: Improving the Binding Assessment of Structure-Based Drug Design Methods'
+  authors: Minsi Ren, Bowen Gao, Bo Qiang, Yanyan Lan
+  venue: NeurIPS Workshop 2023
+  url: https://openreview.net/forum?id=iO59l1LFvJ
+- id: pharmagents2
+  group: Preprints
+  title: 'PharmAgents2: Towards Autonomous End-to-End Drug Discovery'
+  authors: Haichuan Tan, Bowen Gao, Tao Huang, Jiaxin Tan, Xin Hong, Baoguo Yao, Yifei Wang, Zhichao Deng, Hanji Du, Dapeng Jiang, et al.
+  venue: arXiv 2026
+  url: https://arxiv.org/abs/2611.07653
+- id: galaxyvs
+  group: Preprints
+  title: 'GalaxyVS: Exploring 100-Billion Compounds in Seconds'
+  authors: Xin Hong*, Peishun Li*, Wenyu Zhu*, Chengkun Wu, Hao Guo, Haichuan Tan, Qi Wu, Kelin Wu, Liangsheng Chen, Yinjun Jia, Bowen Gao, Xiaodong Jian, Zhiquan Lai, Youyou Lu, Xiangfei Meng, Yanyan Lan
+  venue: bioRxiv 2026
+  url: https://doi.org/10.64898/2026.05.29.728912
+- id: lipschitz
+  group: Preprints
+  title: 'Beyond Lipschitz: Ranking Binding Affinity in Hyperbolic Space'
+  authors: Kelin Wu, Xin Hong, Wenyu Zhu, Bowen Gao, Wei-Ying Ma, Yanyan Lan
+  venue: bioRxiv 2026
+  url: https://doi.org/10.64898/2026.02.01.703164
+- id: pharmagents
+  group: Preprints
+  title: 'PharmAgents: Building a Virtual Pharma with Large Language Model Agents'
+  authors: Bowen Gao*, Yanwen Huang*, Yiqiao Liu*, Wenxuan Xie*, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan
+  venue: arXiv 2025
+  url: https://arxiv.org/abs/2503.22164
+- id: promim
+  group: Preprints
+  title: Multi-level Interaction Modeling for Protein Mutational Effect Prediction
+  authors: Yuanle Mo, Xin Hong, Bowen Gao, Yinjun Jia, Yanyan Lan
+  venue: arXiv 2024
+  url: https://arxiv.org/abs/2405.17802
+- id: canceralign
+  group: Preprints
+  title: 'cancerAlign: Stratifying tumors by unsupervised alignment across cancer types'
+  authors: Bowen Gao, Yunan Luo, Jianzhu Ma, Sheng Wang
+  venue: bioRxiv 2020
+  url: https://doi.org/10.1101/2020.11.17.387860
+  code: https://github.com/bowen-gao/cancerAlign

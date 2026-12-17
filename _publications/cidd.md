@@ -1,22 +1,15 @@
 ---
-title: "Redefining the Task of Bioactivity Prediction"
+title: "CIDD: Collaborative Intelligence for Structure-Based Drug Design Empowered by LLMs"
 collection: publications
 permalink: /publication/cidd
-excerpt: 'Yanwen Huang*, <strong>Bowen Gao*</strong>, Yinjun Jia, Hongbo Ma, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan'
-date: 2025-01-01
-venue: 'ICLR 2025'
-paperurl: "https://openreview.net/pdf?id=S8gbnkCgxZ"
-citation: 'Yanwen Huang*, Bowen Gao*, Yinjun Jia, Hongbo Ma, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan. "Redefining the Task of Bioactivity Prediction." <i>International Conference on Learning Representations (ICLR)</i>, 2025.'
+excerpt: '<strong>Bowen Gao*</strong>, Yanwen Huang*, Yiqiao Liu, Wenxuan Xie, Bowei He, Haichuan Tan, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan'
+date: 2025-12-01
+venue: 'NeurIPS 2025'
+paperurl: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/14391f8ff68b7c51314f7897c581af9c-Abstract-Conference.html"
 ---
 
-Yanwen Huang*, **Bowen Gao***, Yinjun Jia, Hongbo Ma, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan
+<p><strong>Bowen Gao*</strong>, Yanwen Huang*, Yiqiao Liu, Wenxuan Xie, Bowei He, Haichuan Tan, Wei-Ying Ma, Ya-Qin Zhang, Yanyan Lan</p>
 
-## Abstract
+**NeurIPS 2025**
 
-This paper redefines the task of bioactivity prediction by addressing fundamental challenges in current approaches to drug discovery. We propose novel metrics and methodologies that better align with practical needs in pharmaceutical research.
-
-[Download paper here](https://openreview.net/pdf?id=S8gbnkCgxZ)
-
-**Venue:** International Conference on Learning Representations (ICLR) 2025
-
-**Status:** Accepted
+[Paper]({{ page.paperurl }})

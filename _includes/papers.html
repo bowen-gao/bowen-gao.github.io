@@ -1,0 +1,31 @@
+<div class="paper-library">
+  <h2 id="publications--equal-contribution">Publications <span class="section-note">(* equal contribution)</span></h2>
+  {% if page.url == "/" %}<div class="paper-index"><a href="#workshops">Workshops</a> · <a href="#preprints--equal-contribution">Preprints</a> · <a href="{{ '/publications/' | relative_url }}">All papers ↗</a></div>{% endif %}
+  <div class="paper-search" hidden>
+    <input type="search" aria-label="Search all papers" placeholder="Search by title, author, venue or year">
+    <output aria-live="polite"></output>
+  </div>
+  {% assign groups = site.data.papers | group_by: "group" %}
+  {% for group in groups %}
+  <section class="paper-group">
+    {% case group.name %}
+    {% when 'Workshops' %}
+    <h2 id="workshops">Workshop Papers</h2>
+    {% when 'Preprints' %}
+    <h2 id="preprints--equal-contribution">Preprints</h2>
+    {% else %}
+    <h3 class="publication-year"><span>{{ group.name }}</span></h3>
+    {% endcase %}
+    {% for paper in group.items %}
+    <p id="paper-{{ paper.id }}" class="publication-entry">
+      <strong>{{ paper.title | escape }}</strong><br>
+      {{ paper.authors | escape | replace: 'Bowen Gao', '<strong>Bowen Gao</strong>' }}<br>
+      <span class="publication-venue{% if paper.id == 'science' %} venue-science{% elsif group.name == 'Preprints' %} venue-preprint{% endif %}">{{ paper.venue | escape }}</span>
+      <a href="{{ paper.url }}" aria-label="Read {{ paper.title | escape }}">Paper ↗</a>
+      {% if paper.code %}<a href="{{ paper.code }}" aria-label="Code for {{ paper.title | escape }}">Code ↗</a>{% endif %}
+    </p>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+<script defer src="{{ '/assets/js/paper-search.js' | relative_url }}"></script>

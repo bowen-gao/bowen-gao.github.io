@@ -1,0 +1,45 @@
+{% assign agents = site.data.papers | where: 'id', 'pharmagents2' | first %}
+{% assign science = site.data.papers | where: 'id', 'science' | first %}
+{% assign drugclip = site.data.papers | where: 'id', 'drugclip' | first %}
+{% assign editor = site.data.papers | where: 'id', 'coder' | first %}
+<div class="research-highlights" id="aipher">
+  <div class="aipher-intro">
+    <img class="aipher-logo" src="{{ '/images/aipher-logo.png' | relative_url }}" alt="AIPher" width="2035" height="522" decoding="async">
+    <div>
+      <h2>AIPher · 艾斐智药</h2>
+      <p>We’re building AI models and scientific agents for drug discovery at AIPher, a startup incubated by <a href="https://atomlab.yanyanlan.com/">ATOM Lab</a> at Tsinghua AIR. <a href="{{ agents.url }}">Read PharmAgents2 ↗</a></p>
+    </div>
+  </div>
+  <div class="hiring">
+    <p><strong>We’re hiring</strong> researchers, engineers and interns. Send your CV and a short introduction to <a href="mailto:bowen.gao@aipher-tech.com">bowen.gao@aipher-tech.com</a>.</p>
+  </div>
+</div>
+
+<h2 id="news">Latest News</h2>
+<div class="research-news">
+  <p><time datetime="2026-11">Nov 2026</time><span>We released <a href="{{ agents.url }}">PharmAgents2</a>, a joint preprint from AIPher and Tsinghua AIR.</span></p>
+  <p><time datetime="2026-10">Oct 2026</time><span><a href="{{ editor.url }}">Coder as Editor</a> appeared in Findings of EMNLP 2026.</span></p>
+  <p><time datetime="2026-06">Jun 2026</time><span>Our <a href="#paper-galaxyvs">GalaxyVS</a> preprint is available on bioRxiv.</span></p>
+</div>
+
+<h2 id="featured">Featured Research</h2>
+<div class="featured-grid">
+  <a href="{{ agents.url }}">
+    <img src="{{ '/images/agents-network.svg' | relative_url }}" alt="" width="320" height="156">
+    <small>arXiv · 2026</small>
+    <strong>PharmAgents2</strong>
+    <span>We developed a team of AI agents that turns research questions into predictions for experimental testing.</span>
+  </a>
+  <a href="{{ science.url }}">
+    <img src="{{ '/images/genome-screen.svg' | relative_url }}" alt="" width="320" height="156">
+    <small>Science · 2026</small>
+    <strong>Genome-wide screening</strong>
+    <span>We extended DrugCLIP to search for potential binders across thousands of human proteins.</span>
+  </a>
+  <a href="{{ drugclip.url }}">
+    <img src="{{ '/images/contrastive-space.svg' | relative_url }}" alt="" width="320" height="156">
+    <small>NeurIPS · 2023</small>
+    <strong>DrugCLIP</strong>
+    <span>We trained a model to represent protein pockets and small molecules in a shared space.</span>
+  </a>
+</div>
