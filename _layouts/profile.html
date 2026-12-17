@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<div class="research-banner profile-banner">
+  <div class="research-banner__inner">
+    <div class="affiliation">{{ site.author.name }}</div>
+    <h1 class="research-title"><span>{{ page.title }}</span></h1>
+    {% if page.pdf %}
+      <div class="section-links">
+        <a href="{{ page.pdf | relative_url }}" download>Download PDF</a>
+        <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open PDF ↗</a>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+<main id="main">
+  {% include sidebar.html %}
+  <article class="page">
+    <div class="page__content profile-content">
+      {{ content }}
+    </div>
+  </article>
+</main>

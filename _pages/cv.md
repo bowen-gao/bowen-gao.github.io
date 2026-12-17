@@ -1,26 +1,21 @@
 ---
-layout: archive
+layout: profile
 title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
+profile_theme: true
+pdf: /files/resume.pdf
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+<details class="cv-preview">
+  <summary>Preview full CV</summary>
+  <iframe title="Bowen Gao’s CV (PDF)" loading="lazy" src="{{ page.pdf | relative_url }}#view=FitH"></iframe>
+</details>
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <a href="/files/resume.pdf" class="btn btn--info" download>📥 Download PDF</a>
+<div class="cv-timeline" markdown="1">
+
+{% include background.md %}
+
 </div>
-
-<div style="width: 100%; height: 1000px; border: 1px solid #ccc; margin-top: 20px;">
-  <embed src="/files/resume.pdf" type="application/pdf" width="100%" height="100%" />
-</div>
-
-<!-- Fallback for browsers that don't support embed -->
-<noscript>
-  <p style="text-align: center;">
-    Your browser does not support PDF embedding. 
-    <a href="/files/resume.pdf" download>Click here to download the PDF</a>
-  </p>
-</noscript>

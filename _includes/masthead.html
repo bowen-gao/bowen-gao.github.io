@@ -4,11 +4,11 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button{% if page.homepage_refinement %} class="hidden"{% endif %} aria-label="Toggle navigation"><div class="navicon"></div></button>
+        <button{% if page.profile_theme %} class="hidden"{% endif %} aria-label="Toggle navigation"><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg">
             <a href="{{ base_path }}/">
-              {% if page.homepage_refinement %}
+              {% if page.profile_theme %}
                 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 11l10-6 10 6v11l-10 6-10-6zM5 11l10 6 10-6M15 17v11"/>
                   <g fill="#70f3e0" stroke="none">
@@ -29,7 +29,7 @@
               {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if page.homepage_refinement and link.url == "/" %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if page.profile_theme and link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
@@ -37,7 +37,7 @@
     </div>
   </div>
 </div>
-{% if page.homepage_refinement %}
+{% if page.profile_theme and page.url == "/" %}
 <div class="research-banner">
   <div class="research-banner__inner">
     <div class="affiliation">Tsinghua University</div>
