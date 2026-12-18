@@ -1011,16 +1011,6 @@
   display: none;
 }
 
-.homepage-refined .research-news p {
-  display: grid;
-  grid-template-columns: 88px 1fr;
-  align-items: baseline;
-  gap: 14px;
-  margin: 0 0 12px;
-  font-size: 15px;
-}
-
-.homepage-refined .research-news time,
 .homepage-refined .featured-grid small {
   color: #435c91;
   font: 600 12px/1.5 ui-monospace, monospace;
@@ -1135,11 +1125,6 @@
 }
 
 @media (max-width: 460px) {
-  .homepage-refined .research-news p {
-    grid-template-columns: 1fr;
-    gap: 2px;
-  }
-
   .homepage-refined .featured-grid a {
     grid-template-columns: 72px 1fr;
     padding: 14px;

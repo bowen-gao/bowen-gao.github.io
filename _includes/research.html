@@ -1,7 +1,6 @@
 {% assign agents = site.data.papers | where: 'id', 'pharmagents2' | first %}
 {% assign science = site.data.papers | where: 'id', 'science' | first %}
 {% assign drugclip = site.data.papers | where: 'id', 'drugclip' | first %}
-{% assign editor = site.data.papers | where: 'id', 'coder' | first %}
 <div class="research-highlights" id="aipher">
   <div class="aipher-intro">
     <img class="aipher-logo" src="{{ '/images/aipher-logo.png' | relative_url }}" alt="AIPher" width="2035" height="522" decoding="async">
@@ -13,13 +12,6 @@
   <div class="hiring">
     <p><strong>We’re hiring</strong> researchers, engineers and interns. Send your CV and a short introduction to <a href="mailto:bowen.gao@aipher-tech.com">bowen.gao@aipher-tech.com</a>.</p>
   </div>
-</div>
-
-<h2 id="news">Latest News</h2>
-<div class="research-news">
-  <p><time datetime="2026-11">Nov 2026</time><span>We released <a href="{{ agents.url }}">PharmAgents2</a>, a joint preprint from AIPher and Tsinghua AIR.</span></p>
-  <p><time datetime="2026-10">Oct 2026</time><span><a href="{{ editor.url }}">Coder as Editor</a> appeared in Findings of EMNLP 2026.</span></p>
-  <p><time datetime="2026-06">Jun 2026</time><span>Our <a href="#paper-galaxyvs">GalaxyVS</a> preprint is available on bioRxiv.</span></p>
 </div>
 
 <h2 id="featured">Featured Research</h2>
