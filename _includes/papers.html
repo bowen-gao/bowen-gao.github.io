@@ -21,7 +21,7 @@
       <strong>{{ paper.title | escape }}</strong><br>
       {{ paper.authors | escape | replace: 'Bowen Gao', '<strong>Bowen Gao</strong>' }}<br>
       <span class="publication-venue{% if paper.id == 'science' %} venue-science{% elsif group.name == 'Preprints' %} venue-preprint{% endif %}">{{ paper.venue | escape }}</span>
-      <a href="{{ paper.url }}" aria-label="Read {{ paper.title | escape }}">Paper ↗</a>
+      {% if paper.url %}<a href="{{ paper.url }}" aria-label="Read {{ paper.title | escape }}">Paper ↗</a>{% endif %}
       {% if paper.code %}<a href="{{ paper.code }}" aria-label="Code for {{ paper.title | escape }}">Code ↗</a>{% endif %}
     </p>
     {% endfor %}
